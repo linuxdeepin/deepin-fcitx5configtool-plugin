@@ -66,6 +66,10 @@ QStringList Fcitx5ConfigProxyPrivate::formatKey(const QString &shortcut) {
         removeSide("Shift");
     } else if (list.size() == 3 && list.contains("Alt") && list.contains("Meta")) {
         removeSide("Alt");
+    } else if (list.size() == 3) {
+        removeSide("Control");
+        removeSide("Shift");
+        removeSide("Alt");
     } else if (list.size() == 2 && list.contains("Ctrl")) {
         removeSide("Control");
     } else if (list.size() == 2 && list.contains("Shift")) {
@@ -108,6 +112,12 @@ QString Fcitx5ConfigProxyPrivate::formatKeys(const QStringList &keys) {
         appendLeftSide("Control");
     } else if (list.size() == 2 && list.contains("Alt") && list.contains("Super")) {
         appendLeftSide("Alt");
+    } else if (list.size() == 2 && list.contains("Control") && list.contains("Shift")) {
+        appendLeftSide("Control");
+    } else if (list.size() == 2 && list.contains("Control") && list.contains("Alt")) {
+        appendLeftSide("Control");
+    } else if (list.size() == 2 && list.contains("Shift") && list.contains("Alt")) {
+        appendLeftSide("Shift");
     } else if (list.size() == 1 && list.contains("Shift")) {
         appendLeftSide("Shift");
     } else if (list.size() == 1 && list.contains("Control")) {
