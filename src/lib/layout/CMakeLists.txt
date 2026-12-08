@@ -33,6 +33,6 @@ target_link_libraries(${EXECUTABLE_NAME} Fcitx5::Utils Qt${QT_DESIRED_VERSION}::
 install(TARGETS ${EXECUTABLE_NAME} DESTINATION ${KDE_INSTALL_BINDIR})
 fcitx5_translate_desktop_file(
   kbd-layout-viewer6.desktop.in
-  kbd-layout-viewer${QT_DESIRED_VERSION}.desktop PO_DIRECTORY ${PROJECT_SOURCE_DIR}/po/fcitx5-configtool)
+  kbd-layout-viewer${QT_DESIRED_VERSION}.desktop PO_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/../po)
 install(FILES "${CMAKE_CURRENT_BINARY_DIR}/kbd-layout-viewer${QT_DESIRED_VERSION}.desktop"
   DESTINATION ${KDE_INSTALL_APPDIR})
