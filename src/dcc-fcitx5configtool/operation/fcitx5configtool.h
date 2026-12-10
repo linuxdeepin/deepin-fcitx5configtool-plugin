@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 #ifndef FCITX5CONFIGTOOL_H
@@ -7,8 +7,8 @@
 #include "fcitx5configproxy.h"
 #include "fcitx5addonsproxy.h"
 #include "imlistmodel.h"
+#include "immodel.h"
 
-#include <model.h>
 
 #include <QObject>
 #include <QVariant>
@@ -34,17 +34,19 @@ public:
     Fcitx5ConfigProxy *fcitx5ConfigProxy() const;
     Fcitx5AddonsProxy *fcitx5AddonsProxy() const;
     dccV25::KeyboardController *keyboardController() const;
-    Q_INVOKABLE void showAddonSettingsDialog(const QString &addonStr, const QString &title) const;
+    Q_INVOKABLE void showAddonSettingsDialog(const QString &addonStr, const QString &title);
     Q_INVOKABLE IMListModel *imlistModel() const;
-    Q_INVOKABLE fcitx::kcm::IMProxyModel *imProxyModel() const;
+    Q_INVOKABLE IMProxyModel *imProxyModel() const;
     Q_INVOKABLE void openDeepinAppStore() const;
-    Q_INVOKABLE void showIMSettingsDialog(int index) const;
+    Q_INVOKABLE void showIMSettingsDialog(int index);
     Q_INVOKABLE void addIM(int index);
-    Q_INVOKABLE void launchConfigDialog(const QString &uri, const QString &title) const;
+    Q_INVOKABLE QObject *createConfigProxy(const QString &configPath);
+    Q_INVOKABLE void launchExternalProgram(const QString &program);
 
 Q_SIGNALS:
     void requestConfigFinished();
     void requestAddonsFinished();
+    void requestOpenConfigPage(const QString &configPath, const QString &title);
 
 protected Q_SLOTS:
     void init();

@@ -303,4 +303,86 @@
         <translation>ການຈັດການວິທີການປ້ອນຂໍ້ມູນ, ວິທີການປ້ອນຂໍ້ມູນເວົ້າສັ້ນ, ວາລະສານຂັ້ນສູງ</translation>
     </message>
 </context>
+
+
+
+
+<context><name>GenericConfigPage</name>
+    <message>
+        <source><source>Yes</source></source>
+        <translation><source>Yes</source></translation>
+    </message>
+    <message>
+        <source><source>No</source></source>
+        <translation><source>No</source></translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>ກັບຄືນຄ່າເລີ່ມຕົ້ນ</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ຍົກເລີກ</translation>
+    </message>
+    <message>
+        <source><source>Apply</source></source>
+        <translation><source>Apply</source></translation>
+    </message>
+    <message>
+        <source><source>Save</source></source>
+        <translation><source>Save</source></translation>
+    </message>
+    <message>
+        <source><source>Click to set shortcut</source></source>
+        <translation><source>Click to set shortcut</source></translation>
+    </message>
+    <message>
+        <source><source>Remove</source></source>
+        <translation><source>Remove</source></translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>ເພີ່ມ</translation>
+    </message>
+    <message>
+        <source><source>Edit</source></source>
+        <translation><source>Edit</source></translation>
+    </message>
+    <message>
+        <source><source>OK</source></source>
+        <translation><source>OK</source></translation>
+    </message>
+    <message>
+        <source><source>Select Font…</source></source>
+        <translation><source>Select Font…</source></translation>
+    </message>
+    <message>
+        <source><source>Choose Color</source></source>
+        <translation><source>Choose Color</source></translation>
+    </message>
+    <message>
+        <source><source>Font string, e.g. Sans Serif 11</source></source>
+        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+    </message>
+    <message>
+        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
+        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+    </message>
+    <message>
+        <source><source>Configure</source></source>
+        <translation><source>Configure</source></translation>
+    </message>
+    <message>
+        <source><source>Unsupported type (read-only): </source></source>
+        <translation><source>Unsupported type (read-only): </source></translation>
+    </message>
+    <message>
+        <source><source>Saving...</source></source>
+        <translation><source>Saving...</source></translation>
+    </message>
+    <message>
+        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
+        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+    </message>
+</context>
 </TS>

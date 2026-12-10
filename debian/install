@@ -1,6 +1,6 @@
 usr/lib/*/dde-control-center
 usr/share/dde-control-center/translations/*
-usr/share/locale/*/LC_MESSAGES/deepin-fcitx5-configtool.mo
-usr/libexec
 usr/bin/fcitx5-helper
 etc/xdg/autostart
+usr/libexec/dcc-fcitx5configtool-exec
+usr/share/dcc-fcitx5configtool-exec/translations/*

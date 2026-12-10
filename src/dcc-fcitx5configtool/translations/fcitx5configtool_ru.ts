@@ -303,4 +303,86 @@
         <translation>Управление методом ввода, сочетания клавиш метода ввода, расшиленные настройки</translation>
     </message>
 </context>
+
+
+
+
+<context><name>GenericConfigPage</name>
+    <message>
+        <source>Yes</source>
+        <translation>Да</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Нет</translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>Восстановить значения по умолчанию</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>&amp;Отмена</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>&amp;Применить</translation>
+    </message>
+    <message>
+        <source><source>Save</source></source>
+        <translation><source>Save</source></translation>
+    </message>
+    <message>
+        <source><source>Click to set shortcut</source></source>
+        <translation><source>Click to set shortcut</source></translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Удалить</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>Добавить</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Редактировать</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <source>Select Font…</source>
+        <translation>Выбрать &amp;шрифт...</translation>
+    </message>
+    <message>
+        <source><source>Choose Color</source></source>
+        <translation><source>Choose Color</source></translation>
+    </message>
+    <message>
+        <source><source>Font string, e.g. Sans Serif 11</source></source>
+        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+    </message>
+    <message>
+        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
+        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+    </message>
+    <message>
+        <source>Configure</source>
+        <translation>Настроить</translation>
+    </message>
+    <message>
+        <source><source>Unsupported type (read-only): </source></source>
+        <translation><source>Unsupported type (read-only): </source></translation>
+    </message>
+    <message>
+        <source><source>Saving...</source></source>
+        <translation><source>Saving...</source></translation>
+    </message>
+    <message>
+        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
+        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+    </message>
+</context>
 </TS>

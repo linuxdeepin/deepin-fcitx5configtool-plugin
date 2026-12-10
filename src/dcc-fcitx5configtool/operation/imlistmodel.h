@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 // SPDX-License-Identifier: GPL-3.0-or-later
 #ifndef IMLISTMODEL_H
 #define IMLISTMODEL_H
@@ -7,14 +7,10 @@
 #include <QList>
 #include <QString>
 
-namespace fcitx {
-namespace kcm {
-class FilteredIMModel;
-}
-}
-
 namespace deepin {
 namespace fcitx5configtool {
+
+class FilteredIMModel;
 
 struct IMItem
 {
@@ -36,7 +32,7 @@ public:
     explicit IMListModel(QObject *parent = nullptr);
     ~IMListModel() override;
 
-    void resetData(fcitx::kcm::FilteredIMModel *model);
+    void resetData(FilteredIMModel *model);
     int rowCount(const QModelIndex &parent = QModelIndex()) const override;
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
     QHash<int, QByteArray> roleNames() const override;
@@ -54,7 +50,7 @@ Q_SIGNALS:
 
 private:
     QList<IMItem> m_items;
-    fcitx::kcm::FilteredIMModel *m_imModel;
+    FilteredIMModel *m_imModel;
 };
 
 }   // namespace fcitx5configtool

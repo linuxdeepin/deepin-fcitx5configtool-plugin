@@ -1,8 +1,8 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 // SPDX-License-Identifier: GPL-3.0-or-later
 #include "imlistmodel.h"
 
-#include <model.h>
+#include "immodel.h"
 #include <QLoggingCategory>
 
 Q_LOGGING_CATEGORY(imListModel, "fcitx5.configtool.imlistmodel")
@@ -21,7 +21,7 @@ IMListModel::~IMListModel()
     qCDebug(imListModel) << "Entering IMListModel destructor";
 }
 
-void IMListModel::resetData(fcitx::kcm::FilteredIMModel *model)
+void IMListModel::resetData(FilteredIMModel *model)
 {
     qCDebug(imListModel) << "Entering resetData";
     beginResetModel();
@@ -32,7 +32,7 @@ void IMListModel::resetData(fcitx::kcm::FilteredIMModel *model)
         for (int i = 0; i < m_imModel->rowCount(); i++) {
             IMItem item;
             item.name = m_imModel->data(m_imModel->index(i, 0), Qt::DisplayRole).toString();
-            item.uniqueName = m_imModel->data(m_imModel->index(i, 0), fcitx::kcm::FcitxIMUniqueNameRole).toString();
+            item.uniqueName = m_imModel->data(m_imModel->index(i, 0), FcitxIMUniqueNameRole).toString();
             m_items.append(item);
         }
     }

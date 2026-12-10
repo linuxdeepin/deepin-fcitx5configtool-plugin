@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -11,15 +11,10 @@
 
 class QDBusPendingCallWatcher;
 
-namespace fcitx::kcm {
-class DBusProvider;
-class AddonModel;
-class AddonProxyModel;
-}
-
 namespace deepin {
 namespace fcitx5configtool {
 class Fcitx5AddonsProxy;
+class Fcitx5Connection;
 class Fcitx5AddonsProxyPrivate : public QObject
 {
     Q_OBJECT
@@ -27,13 +22,13 @@ class Fcitx5AddonsProxyPrivate : public QObject
     Fcitx5AddonsProxy *const q;
 
 public:
-    explicit Fcitx5AddonsProxyPrivate(Fcitx5AddonsProxy *parent, fcitx::kcm::DBusProvider *dbus);
+    explicit Fcitx5AddonsProxyPrivate(Fcitx5AddonsProxy *parent, Fcitx5Connection *dbus);
 
 private Q_SLOTS:
     void fetchAddonsFinished(QDBusPendingCallWatcher *);
 
 private:
-    fcitx::kcm::DBusProvider *dbusprovider;
+    Fcitx5Connection *connection_;
 
     QMap<QString, fcitx::FcitxQtAddonInfoV2> nameToAddonMap;
     QMap<QString, QStringList> reverseDependencies;

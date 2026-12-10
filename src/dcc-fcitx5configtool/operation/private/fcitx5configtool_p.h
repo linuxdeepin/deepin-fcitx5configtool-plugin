@@ -8,10 +8,6 @@
 #include <QVariant>
 #include <QVariantMap>
 
-namespace fcitx::kcm {
-class IMConfig;
-class DBusProvider;
-}
 
 namespace dccV25 {
 class KeyboardController;
@@ -20,6 +16,8 @@ class KeyboardController;
 namespace deepin {
 namespace fcitx5configtool {
 class Fcitx5ConfigProxy;
+class Fcitx5Connection;
+class IMConfigOperation;
 class Fcitx5AddonsProxy;
 class IMListModel;
 class Fcitx5ConfigToolWorker;
@@ -29,8 +27,8 @@ class Fcitx5ConfigToolWorkerPrivate : public QObject
     friend class Fcitx5ConfigToolWorker;
     Fcitx5ConfigToolWorker *const q;
 
-    fcitx::kcm::IMConfig *imConfig { nullptr };
-    fcitx::kcm::DBusProvider *dbusProvider { nullptr };
+    IMConfigOperation *imConfig { nullptr };
+    Fcitx5Connection *dbusProvider { nullptr };
     Fcitx5ConfigProxy *configProxy { nullptr };
     Fcitx5AddonsProxy *addonsProxy { nullptr };
     IMListModel *imListModel { nullptr };

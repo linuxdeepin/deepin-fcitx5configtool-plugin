@@ -1,24 +1,25 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "fcitx5addonsproxy.h"
 #include "private/fcitx5addonsproxy_p.h"
 
-#include <dbusprovider.h>
-#include <varianthelper.h>
+#include "fcitx5connection.h"
 
-#include <fcitx-utils/standardpath.h>
 
 #include <QDBusPendingCallWatcher>
 #include <QLoggingCategory>
+#include <QFileInfo>
+#include <QProcess>
+#include <fcitx-utils/standardpath.h>
 
 Q_LOGGING_CATEGORY(addonsProxy, "fcitx5.configtool.addonsproxy")
 
 using namespace deepin::fcitx5configtool;
 
-Fcitx5AddonsProxyPrivate::Fcitx5AddonsProxyPrivate(Fcitx5AddonsProxy *parent, fcitx::kcm::DBusProvider *dbus)
-    : q(parent), dbusprovider(dbus)
+Fcitx5AddonsProxyPrivate::Fcitx5AddonsProxyPrivate(Fcitx5AddonsProxy *parent, Fcitx5Connection *dbus)
+    : q(parent), connection_(dbus)
 {
     qCDebug(addonsProxy) << "Entering Fcitx5AddonsProxyPrivate constructor";
 }
@@ -72,7 +73,7 @@ void Fcitx5AddonsProxyPrivate::fetchAddonsFinished(QDBusPendingCallWatcher *watc
     qCDebug(addonsProxy) << "Exiting fetchAddonsFinished";
 }
 
-Fcitx5AddonsProxy::Fcitx5AddonsProxy(fcitx::kcm::DBusProvider *dbus, QObject *parent)
+Fcitx5AddonsProxy::Fcitx5AddonsProxy(Fcitx5Connection *dbus, QObject *parent)
     : QObject(parent), d(new Fcitx5AddonsProxyPrivate(this, dbus))
 {
     qCDebug(addonsProxy) << "Entering Fcitx5AddonsProxy constructor";
@@ -93,12 +94,12 @@ void Fcitx5AddonsProxy::clear()
 void Fcitx5AddonsProxy::load()
 {
     qCDebug(addonsProxy) << "Entering load";
-    if (!d->dbusprovider->controller()) {
+    if (!d->connection_->controller()) {
         qCWarning(addonsProxy) << "DBus controller not available for load";
         return;
     }
 
-    auto call = d->dbusprovider->controller()->GetAddonsV2();
+    auto call = d->connection_->controller()->GetAddonsV2();
     auto watcher = new QDBusPendingCallWatcher(call, this);
     connect(watcher, &QDBusPendingCallWatcher::finished, d,
             &Fcitx5AddonsProxyPrivate::fetchAddonsFinished);
@@ -136,7 +137,16 @@ void Fcitx5AddonsProxy::setEnableAddon(const QString &addonStr, bool enable)
         qCWarning(addonsProxy) << "Addon not found:" << addonStr;
         return;
     }
-    
+    if (!d->connection_) {
+        qCWarning(addonsProxy) << "Cannot change addon state: Fcitx connection is not available";
+        return;
+    }
+    auto *controller = d->connection_->controller();
+    if (!controller) {
+        qCWarning(addonsProxy) << "Cannot change addon state: DBus controller is not available";
+        return;
+    }
+
     fcitx::FcitxQtAddonStateList list;
     auto &addon = d->nameToAddonMap[addonStr];
     addon.setEnabled(enable);
@@ -147,11 +157,23 @@ void Fcitx5AddonsProxy::setEnableAddon(const QString &addonStr, bool enable)
                 
     if (list.size()) {
         qCInfo(addonsProxy) << "Setting addon states and restarting fcitx5.";
-        d->dbusprovider->controller()->SetAddonsState(list);
+        controller->SetAddonsState(list);
+
+        const std::string fcitxExecutable =
+            fcitx::StandardPath::fcitxPath("bindir", "fcitx5");
+        const QString fcitxExecutablePath = QString::fromStdString(fcitxExecutable);
+        if (fcitxExecutablePath.isEmpty() || !QFileInfo::exists(fcitxExecutablePath)) {
+            qCWarning(addonsProxy) << "fcitx5 executable not found at configured Fcitx bindir:"
+                                   << fcitxExecutablePath;
+            return;
+        }
+
         QProcess p;
         p.start("killall", QStringList() << "fcitx5");
         p.waitForFinished();
-        QProcess::startDetached(QString::fromStdString(fcitx::StandardPath::fcitxPath("bindir", "fcitx5")), QStringList());
+        if (!QProcess::startDetached(fcitxExecutablePath, QStringList())) {
+            qCWarning(addonsProxy) << "Failed to restart fcitx5 from" << fcitxExecutablePath;
+        }
     }
     qCDebug(addonsProxy) << "Exiting setEnableAddon";
 }
