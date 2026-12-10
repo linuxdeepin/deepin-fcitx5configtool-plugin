@@ -1,59 +1,51 @@
 %global _enable_debug_package 0
 %global debug_package %{nil}
 %global __os_install_post /usr/lib/rpm/brp-compress %{nil}
-%{!?gtk2_binary_version: %global gtk2_binary_version %(pkg-config  --variable=gtk_binary_version gtk+-2.0)}
-%{!?gtk3_binary_version: %global gtk3_binary_version %(pkg-config  --variable=gtk_binary_version gtk+-3.0)}
 
 Name:		deepin-fcitx5configtool-plugin
-Summary:		An input method framework
+Summary:		Fcitx5 configuration tool plugin for DDE Control Center
 Version:		0.1.17
 Release:		1%{?dist}
-License:		GPLv2+
-URL:			https://fcitx-im.org/wiki/Fcitx
+License:		GPL-3.0-or-later
+URL:			https://github.com/linuxdeepin/deepin-fcitx5configtool-plugin
 Source0:		%{name}-%{version}.tar.xz
-BuildRequires:		gcc-c++
-BuildRequires:		pango-devel, dbus-devel
-%if 0%{?rhel} < 8
-%else
-%ifarch aarch64 s390x
-%else
-BuildRequires:		enchant-devel
-%endif
-%endif
+Requires:		%{_libexecdir}/fcitx5-qt6-gui-wrapper
 
+BuildRequires:		gcc-c++
 BuildRequires:		cmake
-BuildRequires:		fcitx, fcitx-devel
-BuildRequires:		fcitx-qt5-devel
-BuildRequires:		dtkwidget-devel
-BuildRequires:		dtkgui-devel dtkcore-devel
-BuildRequires:		gtest-devel, gtk3-devel, gtk2-devel
-BuildRequires:		qt5-qttools-devel
 BuildRequires:		pkgconfig
-BuildRequires:		gtest-devel
+BuildRequires:		pango-devel
+BuildRequires:		dbus-devel
+BuildRequires:		qt6-qtbase-devel
+BuildRequires:		qt6-qttools-devel
+BuildRequires:		qt6-qtdeclarative-devel
+BuildRequires:		qt6-qt5compat-devel
+BuildRequires:		qt6-qtsvg-devel
+BuildRequires:		libdtk6core-devel
+BuildRequires:		libdtk6gui-devel
+BuildRequires:		libdtk6widget-devel
 BuildRequires:		dde-control-center-devel
-BuildRequires:		iso-codes, dbus-glib-devel
-BuildRequires:	 	gmock-devel, unique-devel
-BuildRequires:		dtkwidget-devel
-BuildRequires:		dtkgui-devel dtkcore-devel
-BuildRequires:		qt5-qtbase-devel
-BuildRequires:		qt5-qtbase-gui
-BuildRequires:		qt5-qtbase
-BuildRequires:		dde-qt-dbus-factory-devel
+BuildRequires:		fcitx5-devel
+BuildRequires:		fcitx5-qt6-devel
+BuildRequires:		libicu-devel
+BuildRequires:		libpolkit-qt6-1-devel
+BuildRequires:		libudev-devel
 
 %description
-Fcitx is an input method framework with extension support. Currently it
-supports Linux and Unix systems like FreeBSD.
-
-Fcitx tries to provide a native feeling under all desktop as well as a light
-weight core. You can easily customize it to fit your requirements.
+Deepin Fcitx5 Configtool Plugin is a DDE Control Center plugin for
+configuring Fcitx5 input method framework. It provides input method
+management, keyboard layout configuration, global options, and addon
+management through DCC QML pages and Fcitx5 D-Bus interfaces.
 
 %package data
-Summary:		fcitx-config-tools and multilanguages translations
+Summary:		Configuration data and translations for %{name}
 BuildArch:		noarch
-Requires:	 	fcitx
+Requires:		fcitx5
+Requires:		qt6-qtdeclarative
 
 %description data
-The %{name} package provides fcitx-config-tools and multilanguages translations
+The %{name}-data package provides configuration data and multilingual
+translations for the Fcitx5 configuration tool plugin.
 
 %prep
 
@@ -62,22 +54,24 @@ The %{name} package provides fcitx-config-tools and multilanguages translations
 %build
 mkdir -p build
 pushd build
-%cmake .. -DCMAKE_SAFETYTEST_ARG="CMAKE_SAFETYTEST_ARG_OFF" 
+%cmake .. \
+    -DCMAKE_SAFETYTEST_ARG="CMAKE_SAFETYTEST_ARG_OFF" \
+    -DENABLE_KCM=Off \
+    -DCMAKE_BUILD_TYPE=Release
 popd
 make %{?_smp_mflags} -C build
 
 %install
 %make_install INSTALL="install -p" -C build
 
-%post 
+%post
 
-%postun  
+%postun
 
-%files 
+%files
 %doc README.md
-%license
+%license LICENSES/*
 %{_exec_prefix}/*
 /lib/*
 
 %exclude %{_sysconfdir}/*
-

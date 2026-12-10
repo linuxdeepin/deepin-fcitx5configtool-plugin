@@ -303,4 +303,86 @@
         <translation>Giriş yöntemi yönetimi, giriş yöntemi kısayolları, gelişmiş ayarlar</translation>
     </message>
 </context>
+
+
+
+
+<context><name>GenericConfigPage</name>
+    <message>
+        <source>Yes</source>
+        <translation>Evet</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Hayır</translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>Varsayılanları Geri Yükle</translation>
+    </message>
+    <message>
+        <source><source>Cancel</source></source>
+        <translation><source>Cancel</source></translation>
+    </message>
+    <message>
+        <source><source>Apply</source></source>
+        <translation><source>Apply</source></translation>
+    </message>
+    <message>
+        <source><source>Save</source></source>
+        <translation><source>Save</source></translation>
+    </message>
+    <message>
+        <source><source>Click to set shortcut</source></source>
+        <translation><source>Click to set shortcut</source></translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Kaldır</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>Ekle</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Düzenle</translation>
+    </message>
+    <message>
+        <source><source>OK</source></source>
+        <translation><source>OK</source></translation>
+    </message>
+    <message>
+        <source>Select Font…</source>
+        <translation>Seç &amp;Yazı tipi...</translation>
+    </message>
+    <message>
+        <source><source>Choose Color</source></source>
+        <translation><source>Choose Color</source></translation>
+    </message>
+    <message>
+        <source><source>Font string, e.g. Sans Serif 11</source></source>
+        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+    </message>
+    <message>
+        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
+        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+    </message>
+    <message>
+        <source>Configure</source>
+        <translation>Yapılandır</translation>
+    </message>
+    <message>
+        <source><source>Unsupported type (read-only): </source></source>
+        <translation><source>Unsupported type (read-only): </source></translation>
+    </message>
+    <message>
+        <source><source>Saving...</source></source>
+        <translation><source>Saving...</source></translation>
+    </message>
+    <message>
+        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
+        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+    </message>
+</context>
 </TS>

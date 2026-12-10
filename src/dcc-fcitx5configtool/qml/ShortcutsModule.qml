@@ -152,10 +152,6 @@ DccObject {
     }
 
     Component.onCompleted: {
-        // 设置翻译后的显示数组
-        enumKeysDisplay = ["Ctrl+Shift", "Alt+Shift", qsTr("None")]
-        triggerEnumKeysDisplay = ["Shift", "Ctrl+Space", qsTr("None")]
-
         let enumInitOpt = dccData.fcitx5ConfigProxy.globalConfigOption(cfgGroup, cfgEnumKey)
         let enumInitVal = enumInitOpt && enumInitOpt.value ? enumInitOpt.value : []
         let enumInitIdx = calculateEnumerateForwardKeys(enumInitVal)

@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -11,13 +11,10 @@
 
 class QTimer;
 
-namespace fcitx::kcm {
-class DBusProvider;
-}
-
 namespace deepin {
 namespace fcitx5configtool {
 class Fcitx5ConfigProxy;
+class Fcitx5Connection;
 class Fcitx5ConfigProxyPrivate : public QObject
 {
     Q_OBJECT
@@ -26,14 +23,14 @@ class Fcitx5ConfigProxyPrivate : public QObject
 
 public:
     explicit Fcitx5ConfigProxyPrivate(Fcitx5ConfigProxy *parent,
-                                     fcitx::kcm::DBusProvider *dbus,
+                                     Fcitx5Connection *dbus,
                                      const QString &path);
     QStringList formatKey(const QString &shortcut);
     QString formatKeys(const QStringList &keys);
     QVariant readDBusValue(const QVariant &value);
 
 private:
-    fcitx::kcm::DBusProvider *dbusprovider;
+    Fcitx5Connection *connection_;
     QString path;
     QVariantMap configValue;
     fcitx::FcitxQtConfigTypeList configTypes;

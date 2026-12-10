@@ -1,31 +1,26 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #ifndef FCITX5ADDONSPROXY_H
 #define FCITX5ADDONSPROXY_H
 
-#include <addonmodel.h>
-
 #include <QMap>
 #include <QObject>
 #include <QVariant>
-
-namespace fcitx::kcm {
-class DBusProvider;
-}
 
 class QDBusPendingCallWatcher;
 
 namespace deepin {
 namespace fcitx5configtool {
 class Fcitx5AddonsProxyPrivate;
+class Fcitx5Connection;
 class Fcitx5AddonsProxy : public QObject
 {
     Q_OBJECT
 
 public:
-    explicit Fcitx5AddonsProxy(fcitx::kcm::DBusProvider *dbus, QObject *parent = nullptr);
+    explicit Fcitx5AddonsProxy(Fcitx5Connection *dbus, QObject *parent = nullptr);
     ~Fcitx5AddonsProxy();
 
     void clear();

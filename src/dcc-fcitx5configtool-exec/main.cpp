@@ -1,86 +1,42 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
+// CLI entry point for the standalone Qt Widgets configuration process.
+#include "configdialog.h"
 
-#include <QLoggingCategory>
-#include <QApplication>
-
-Q_LOGGING_CATEGORY(fcitx5Exec, "fcitx5.configtool.exec")
 #include <QCommandLineParser>
-#include <QCommandLineOption>
 #include <QDebug>
+#include <QLocale>
+#include <DApplication>
+#include <fcitxqtdbustypes.h>
 
-#include <configwidget.h>
-#include <dbusprovider.h>
-
-using namespace fcitx::kcm;
-
-int main(int argc, char *argv[])
+int main(int argc, char **argv)
 {
-    QApplication app(argc, argv);
-    app.setApplicationName("dcc-fcitx5configtool-exec");
-    app.setApplicationVersion("1.0");
+    Dtk::Widget::DApplication app(argc, argv);
+    app.setApplicationName(QStringLiteral("dcc-fcitx5configtool-exec"));
+    // This process hosts exactly one standalone settings dialog. Do not leave
+    // its event loop alive if the last top-level window is closed.
+    app.setQuitOnLastWindowClosed(true);
 
-    // 创建命令行解析器
+    const QList<QLocale> localeFallback{QLocale::system()};
+
+    // Loads DTK, Qt, QtBase and this executable's own catalog from the
+    // standard DApplication translation locations.
+    const bool translationsLoaded = app.loadTranslator(localeFallback);
+    qInfo() << "Translation load status:" << translationsLoaded
+            << "application=" << app.applicationName()
+            << "locale=" << QLocale::system().name();
+
     QCommandLineParser parser;
-    parser.setApplicationDescription("Fcitx5 Configuration Tool");
     parser.addHelpOption();
-    parser.addVersionOption();
-
-    const QString &transPath = QLibraryInfo::path(QLibraryInfo::TranslationsPath);
-    QStringList qtTrans = { QDir(transPath).filePath("qt_"), QDir(transPath).filePath("qtbase_") };
-    for (const QString &trans : qtTrans) {
-        QTranslator *translator = new QTranslator;
-        const QString filename = trans + QLocale::system().name();
-        bool ret = translator->load(filename);
-        qCInfo(fcitx5Exec) << "Loading translator file:" << filename;
-
-        if (!ret) {
-            delete translator;
-            continue;
-        }
-
-        app.installTranslator(translator);
-    }
-
-    // 添加命令行选项
-    QCommandLineOption uriOption(QStringList() << "u"
-                                               << "uri",
-                                 "Specify uri",
-                                 "uri");
+    QCommandLineOption uriOption({"u", "uri"}, QObject::tr("Config URI"), "uri");
+    QCommandLineOption titleOption({"t", "title"}, QObject::tr("Dialog title"), "title");
     parser.addOption(uriOption);
-
-    QCommandLineOption titleOption(QStringList() << "t"
-                                                 << "title",
-                                   "Specify dialog title",
-                                   "title");
     parser.addOption(titleOption);
-
-    // 解析命令行参数
     parser.process(app);
 
-    // 获取参数值
-    QString uri = parser.value(uriOption);
-    QString title = parser.value(titleOption);
-    qCInfo(fcitx5Exec) << "Parsed command line arguments - uri:" << uri
-                      << "title:" << title;
-    if (uri.isEmpty()) {
-        qCWarning(fcitx5Exec) << "URI parameter is required but not provided";
-        parser.showHelp(1);
-    }
-
-    qCDebug(fcitx5Exec) << "Initializing DBusProvider";
-    DBusProvider *dbusProvider = new DBusProvider(&app);
-
-    qCInfo(fcitx5Exec) << "Creating config dialog for uri:" << uri;
-    QPointer<QDialog> dialog = ConfigWidget::configDialog(nullptr,
-                                                          dbusProvider,
-                                                          uri,
-                                                          title);
-    if (!dialog) {
-        qCCritical(fcitx5Exec) << "Failed to create config dialog for uri:" << uri;
-        return 1;
-    }
-
-    return dialog->exec();
+    const QString uri = parser.value(uriOption);
+    if (uri.isEmpty()) return 2;
+    fcitx::registerFcitxQtDBusTypes();
+    return fcitx5configtool::runConfigDialog(uri, parser.value(titleOption));
 }

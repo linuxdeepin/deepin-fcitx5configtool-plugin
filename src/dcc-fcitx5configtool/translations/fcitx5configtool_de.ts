@@ -303,4 +303,86 @@
         <translation>Eingabemethodehündlung, Eingabe-Kürzel, Erweiterte Einstellungen</translation>
     </message>
 </context>
+
+
+
+
+<context><name>GenericConfigPage</name>
+    <message>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Nein</translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>Standardeinstellungen wiederherstellen</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>&amp;Abbrechen</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>&amp;Anwenden</translation>
+    </message>
+    <message>
+        <source><source>Save</source></source>
+        <translation><source>Save</source></translation>
+    </message>
+    <message>
+        <source><source>Click to set shortcut</source></source>
+        <translation><source>Click to set shortcut</source></translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Entfernen</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>Hinzufügen</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Bearbeiten</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <source>Select Font…</source>
+        <translation>Auswahl &amp;Font</translation>
+    </message>
+    <message>
+        <source><source>Choose Color</source></source>
+        <translation><source>Choose Color</source></translation>
+    </message>
+    <message>
+        <source><source>Font string, e.g. Sans Serif 11</source></source>
+        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+    </message>
+    <message>
+        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
+        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+    </message>
+    <message>
+        <source>Configure</source>
+        <translation>Konfigurieren</translation>
+    </message>
+    <message>
+        <source><source>Unsupported type (read-only): </source></source>
+        <translation><source>Unsupported type (read-only): </source></translation>
+    </message>
+    <message>
+        <source><source>Saving...</source></source>
+        <translation><source>Saving...</source></translation>
+    </message>
+    <message>
+        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
+        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+    </message>
+</context>
 </TS>

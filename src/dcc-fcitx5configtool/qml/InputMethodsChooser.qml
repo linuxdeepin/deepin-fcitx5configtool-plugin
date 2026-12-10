@@ -13,7 +13,7 @@ Loader {
     id: loader
     active: false
     required property var viewModel
-    signal selected(string data)
+    signal selected(int index)
 
     sourceComponent: ResizableDialogWindow {
         id: imDialog
@@ -40,12 +40,12 @@ Loader {
                 Layout.fillWidth: true
                 placeholder: qsTr("Search")
                 onTextChanged: {
-                    console.log("search: ", text)
-                    viewModel.filterText = text
+                    if (viewModel)
+                        viewModel.filterText = text
                 }
                 onEditingFinished: {
-                    console.log("search: ", text)
-                    viewModel.filterText = text
+                    if (viewModel)
+                        viewModel.filterText = text
                 }
             }
 
@@ -80,6 +80,8 @@ Loader {
                 }
 
                 delegate: Rectangle {
+                    required property int index
+                    required property string name
                     width: itemsView.width
                     height: checkDelegate.height
                     color: D.DTK.palette.base
@@ -88,15 +90,14 @@ Loader {
                     D.CheckDelegate {
                         id: checkDelegate
                         width: parent.width
-                        text: model.name
+                        text: parent.name
                         hoverEnabled: true
                         ButtonGroup.group: langGroup
                         
                         onCheckedChanged: {
                             if (checked) {
-                                console.log("checked", model.name, model.index)
-                                itemsView.checkedIM = model.name
-                                itemsView.checkedIndex = model.index
+                                itemsView.checkedIM = parent.name
+                                itemsView.checkedIndex = parent.index
                             }
                         }
                     }
@@ -146,7 +147,8 @@ Loader {
         }
         onClosing: {
             loader.active = false
-            viewModel.filterText = ""
+            if (viewModel)
+                viewModel.filterText = ""
         }
     }
 

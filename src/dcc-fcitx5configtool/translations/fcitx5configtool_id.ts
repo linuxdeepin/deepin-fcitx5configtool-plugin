@@ -31,8 +31,8 @@
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="81"/>
-        <source>Keyboard layout</source>
-        <translation type="unfinished"/>
+        <source><source>Keyboard layout</source></source>
+        <translation><source>Keyboard layout</source></translation>
     </message>
 </context>
 <context>
@@ -301,6 +301,88 @@
         <location filename="../qml/Fcitx5configtool.qml" line="9"/>
         <source>Input method management, input method shortcuts, advanced settings</source>
         <translation>Manajemen metode masuk, pintasan metode masuk, pengaturan lanjutan</translation>
+    </message>
+</context>
+
+
+
+
+<context><name>GenericConfigPage</name>
+    <message>
+        <source><source>Yes</source></source>
+        <translation><source>Yes</source></translation>
+    </message>
+    <message>
+        <source><source>No</source></source>
+        <translation><source>No</source></translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>Pulihkan baku</translation>
+    </message>
+    <message>
+        <source><source>Cancel</source></source>
+        <translation><source>Cancel</source></translation>
+    </message>
+    <message>
+        <source><source>Apply</source></source>
+        <translation><source>Apply</source></translation>
+    </message>
+    <message>
+        <source><source>Save</source></source>
+        <translation><source>Save</source></translation>
+    </message>
+    <message>
+        <source><source>Click to set shortcut</source></source>
+        <translation><source>Click to set shortcut</source></translation>
+    </message>
+    <message>
+        <source><source>Remove</source></source>
+        <translation><source>Remove</source></translation>
+    </message>
+    <message>
+        <source><source>Add</source></source>
+        <translation><source>Add</source></translation>
+    </message>
+    <message>
+        <source><source>Edit</source></source>
+        <translation><source>Edit</source></translation>
+    </message>
+    <message>
+        <source><source>OK</source></source>
+        <translation><source>OK</source></translation>
+    </message>
+    <message>
+        <source><source>Select Font…</source></source>
+        <translation><source>Select Font…</source></translation>
+    </message>
+    <message>
+        <source><source>Choose Color</source></source>
+        <translation><source>Choose Color</source></translation>
+    </message>
+    <message>
+        <source><source>Font string, e.g. Sans Serif 11</source></source>
+        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+    </message>
+    <message>
+        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
+        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+    </message>
+    <message>
+        <source><source>Configure</source></source>
+        <translation><source>Configure</source></translation>
+    </message>
+    <message>
+        <source><source>Unsupported type (read-only): </source></source>
+        <translation><source>Unsupported type (read-only): </source></translation>
+    </message>
+    <message>
+        <source><source>Saving...</source></source>
+        <translation><source>Saving...</source></translation>
+    </message>
+    <message>
+        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
+        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
     </message>
 </context>
 </TS>

@@ -13,6 +13,10 @@ Control {
     property string text
     property string placeholderText
     property alias keys: listener.keys
+    property bool recording: false
+    signal sequenceAccepted(var sequence)
+    property bool allowModifierLess: true
+    property bool allowModifierOnly: true
     property D.Palette backgroundColor: DS.Style.keySequenceEdit.background
     property D.Palette placeholderTextColor: DS.Style.keySequenceEdit.placeholderText
 
@@ -70,15 +74,57 @@ Control {
                 anchors.fill: parent
                 onClicked: {
                     listener.clearKeys()
+                    control.text = ""
+                    control.recording = true
                     control.forceActiveFocus()
                 }
             }
         }
     }
+    onActiveFocusChanged: {
+        if (!activeFocus && recording) {
+            sequenceAccepted((keys || []).slice())
+            recording = false
+        }
+    }
+
+    Keys.onPressed: function(event) {
+        if (!event.isAutoRepeat)
+            control.recording = true
+    }
     Keys.onReleased: function (event) {
-        if (!event.isAutoRepeat
-                && !(event.modifiers & (Qt.ShiftModifier | Qt.ControlModifier
-                                        | Qt.AltModifier | Qt.MetaModifier))) {
+        if (event.isAutoRepeat)
+            return
+
+        var sequence = control.keys || []
+        var modifiers = ["Ctrl", "Control", "Shift", "Alt", "Meta", "Super"]
+        var containsModifier = false
+        var modifierOnly = sequence.length > 0
+        for (var i = 0; i < sequence.length; ++i) {
+            var isModifier = modifiers.indexOf(String(sequence[i])) >= 0
+            containsModifier = containsModifier || isModifier
+            modifierOnly = modifierOnly && isModifier
+        }
+
+        if (modifierOnly && !control.allowModifierOnly) {
+            listener.clearKeys()
+            control.text = qsTr("Modifier-only shortcuts are not allowed")
+            control.recording = false
+            return
+        }
+        if (sequence.length > 0 && !containsModifier && !control.allowModifierLess) {
+            listener.clearKeys()
+            control.text = qsTr("Shortcuts without modifiers are not allowed")
+            control.recording = false
+            return
+        }
+        if (control.recording) {
+            control.sequenceAccepted(sequence.slice())
+            control.recording = false
+        }
+        if (!(event.modifiers & (Qt.ShiftModifier | Qt.ControlModifier
+                                 | Qt.AltModifier | Qt.MetaModifier))) {
+            control.text = ""
             control.focus = false
         }
     }

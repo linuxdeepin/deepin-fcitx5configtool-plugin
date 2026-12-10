@@ -303,4 +303,87 @@
         <translation>輸入法管理、輸入法快捷鍵、高級設置</translation>
     </message>
 </context>
+
+
+
+
+<context>
+    <name>GenericConfigPage</name>
+    <message>
+        <source>Yes</source>
+        <translation>是</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>否</translation>
+    </message>
+    <message>
+        <source>Restore Defaults</source>
+        <translation>還原預設值</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>套用</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>儲存</translation>
+    </message>
+    <message>
+        <source>Click to set shortcut</source>
+        <translation>按一下以設定快捷鍵</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>移除</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>新增</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>編輯</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>確定</translation>
+    </message>
+    <message>
+        <source>Select Font…</source>
+        <translation>選擇字型…</translation>
+    </message>
+    <message>
+        <source>Choose Color</source>
+        <translation>選擇顏色</translation>
+    </message>
+    <message>
+        <source>Font string, e.g. Sans Serif 11</source>
+        <translation>字型字串，例如 Sans Serif 11</translation>
+    </message>
+    <message>
+        <source>Color, e.g. #FF0000FF (RGBA)</source>
+        <translation>顏色，例如 #FF0000FF（RGBA）</translation>
+    </message>
+    <message>
+        <source>Configure</source>
+        <translation>設定</translation>
+    </message>
+    <message>
+        <source>Unsupported type (read-only): </source>
+        <translation>不支援的類型（唯讀）：</translation>
+    </message>
+    <message>
+        <source>Saving...</source>
+        <translation>正在儲存…</translation>
+    </message>
+    <message>
+        <source>Failed to save configuration. Draft retained. Please retry.</source>
+        <translation>設定儲存失敗，草稿已保留，請重試。</translation>
+    </message>
+</context>
 </TS>

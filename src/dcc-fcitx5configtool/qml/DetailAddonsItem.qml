@@ -13,6 +13,48 @@ DccObject {
     property var globalAddons: []
     property bool loading: true
 
+    function openAddonConfig(configPath, title) {
+        // Load on demand. A static GenericConfigPage reference makes its
+        // optional picker modules a dependency of the entire DCC plugin and
+        // prevents the input-method page from loading if they are unavailable.
+        var component = Qt.createComponent(Qt.resolvedUrl("GenericConfigPage.qml"))
+        function createDialog() {
+            if (component.status !== Component.Ready) {
+                console.warn("Add-on config editor unavailable:", component.errorString())
+                return
+            }
+            var dialog = component.createObject(null, {
+                configPath: configPath,
+                configTitle: title
+            })
+            if (!dialog) {
+                console.warn("Failed to create add-on config editor:", component.errorString())
+                return
+            }
+            dialog.show()
+        }
+        if (component.status === Component.Loading) {
+            component.statusChanged.connect(function() {
+                if (component.status === Component.Ready)
+                    createDialog()
+                else if (component.status === Component.Error)
+                    console.warn("Failed to load add-on config editor:", component.errorString())
+            })
+        } else if (component.status === Component.Ready) {
+            createDialog()
+        } else {
+            console.warn("Failed to load add-on config editor:", component.errorString())
+        }
+    }
+
+    Connections {
+        target: dccData
+        function onRequestOpenConfigPage(configPath, title) {
+            if (configPath.indexOf("fcitx://config/addon/") === 0)
+                root.openAddonConfig(configPath, title)
+        }
+    }
+
     Component.onCompleted: {
         dccData.fcitx5AddonsProxy.onRequestAddonsFinished.connect(() => {
                                                                       globalAddons = dccData.fcitx5AddonsProxy.globalAddons()
@@ -39,7 +81,8 @@ DccObject {
                     }
                 }
                 page: RowLayout {
-                    width: parent.parentItem.width
+                    width: parent && parent.parentItem ? parent.parentItem.width
+                                                        : (parent ? parent.width : 0)
                     spacing: 0
                     CheckBox {
                         Layout.alignment: Qt.AlignLeft
@@ -79,18 +122,14 @@ DccObject {
                             visible: modelData.configurable && isHovered
                             enabled: modelData.enabled
                             onClicked: {
-                                dccData.showAddonSettingsDialog(
-                                            modelData.uniqueName,
-                                            modelData.name)
+                                dccData.showAddonSettingsDialog(modelData.uniqueName, modelData.name)
                             }
                         }
                     }
-                    MouseArea {
-                        anchors.fill: parent
-                        hoverEnabled: true
-                        onEntered: isHovered = true
-                        onExited: isHovered = false
-                        acceptedButtons: Qt.NoButton
+                    // Track hover without placing a MouseArea over the settings
+                    // ToolButton; an overlay can prevent its click from reaching it.
+                    HoverHandler {
+                        onHoveredChanged: isHovered = hovered
                     }
                 }
             }
