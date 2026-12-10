@@ -1,60 +1,60 @@
 <?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="vi">
 <context><name>ConfigDialogImpl</name>
     <message>
-        <source><source>&amp;OK</source></source>
-        <translation><source>&amp;OK</source></translation>
+        <source>&amp;OK</source>
+        <translation>&amp;OK</translation>
     </message>
     <message>
-        <source><source>&amp;Cancel</source></source>
-        <translation><source>&amp;Cancel</source></translation>
+        <source>&amp;Cancel</source>
+        <translation>&amp;Cancel</translation>
     </message>
     <message>
         <source>Restore &amp;Defaults</source>
         <translation>Khôi phục Mặc định</translation>
     </message>
     <message>
-        <source><source>Fcitx 5 is not running.</source></source>
-        <translation><source>Fcitx 5 is not running.</source></translation>
+        <source>Fcitx 5 is not running.</source>
+        <translation>Fcitx 5 is not running.</translation>
     </message>
     <message>
-        <source><source>Unable to load settings: %1</source></source>
-        <translation><source>Unable to load settings: %1</source></translation>
+        <source>Unable to load settings: %1</source>
+        <translation>Unable to load settings: %1</translation>
     </message>
     <message>
-        <source><source>This component does not expose configurable options.</source></source>
-        <translation><source>This component does not expose configurable options.</source></translation>
+        <source>This component does not expose configurable options.</source>
+        <translation>This component does not expose configurable options.</translation>
     </message>
     <message>
-        <source><source>Configure</source></source>
-        <translation><source>Configure</source></translation>
+        <source>Configure</source>
+        <translation>Configure</translation>
     </message>
     <message>
-        <source><source>Yes</source></source>
-        <translation><source>Yes</source></translation>
+        <source>Yes</source>
+        <translation>Yes</translation>
     </message>
     <message>
-        <source><source>No</source></source>
-        <translation><source>No</source></translation>
+        <source>No</source>
+        <translation>No</translation>
     </message>
     <message>
-        <source><source>Remove</source></source>
-        <translation><source>Remove</source></translation>
+        <source>Remove</source>
+        <translation>Remove</translation>
     </message>
     <message>
-        <source><source>Add</source></source>
-        <translation><source>Add</source></translation>
+        <source>Add</source>
+        <translation>Add</translation>
     </message>
     <message>
-        <source><source>Edit</source></source>
-        <translation><source>Edit</source></translation>
+        <source>Edit</source>
+        <translation>Edit</translation>
     </message>
     <message>
-        <source><source>Move Up</source></source>
-        <translation><source>Move Up</source></translation>
+        <source>Move Up</source>
+        <translation>Move Up</translation>
     </message>
     <message>
-        <source><source>Move Down</source></source>
-        <translation><source>Move Down</source></translation>
+        <source>Move Down</source>
+        <translation>Move Down</translation>
     </message>
     <message>
         <source>Select Font...</source>

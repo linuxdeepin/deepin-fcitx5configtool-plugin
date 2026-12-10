@@ -17,12 +17,12 @@
         <translation>Fcitx 5 läuft nicht.</translation>
     </message>
     <message>
-        <source><source>Unable to load settings: %1</source></source>
-        <translation><source>Unable to load settings: %1</source></translation>
+        <source>Unable to load settings: %1</source>
+        <translation>Unable to load settings: %1</translation>
     </message>
     <message>
-        <source><source>This component does not expose configurable options.</source></source>
-        <translation><source>This component does not expose configurable options.</source></translation>
+        <source>This component does not expose configurable options.</source>
+        <translation>This component does not expose configurable options.</translation>
     </message>
     <message>
         <source>Configure</source>

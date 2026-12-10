@@ -31,8 +31,8 @@
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="81"/>
-        <source><source>Keyboard layout</source></source>
-        <translation><source>Keyboard layout</source></translation>
+        <source>Keyboard layout</source>
+        <translation>Keyboard layout</translation>
     </message>
 </context>
 <context>
@@ -98,84 +98,84 @@
     <name>KeyboardLayout</name>
     <message>
         <location filename="../qml/KeyboardLayout.qml" line="16"/>
-        <source><source>Keyboard layout</source></source>
-        <translation><source>Keyboard layout</source></translation>
+        <source>Keyboard layout</source>
+        <translation>Keyboard layout</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayout.qml" line="34"/>
-        <source><source>done</source></source>
-        <translation><source>done</source></translation>
+        <source>done</source>
+        <translation>done</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayout.qml" line="34"/>
-        <source><source>edit</source></source>
-        <translation><source>edit</source></translation>
+        <source>edit</source>
+        <translation>edit</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayout.qml" line="57"/>
-        <source><source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source></source>
-        <translation><source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source></translation>
+        <source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source>
+        <translation>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayout.qml" line="142"/>
-        <source><source>Add new keyboard layout...</source></source>
-        <translation><source>Add new keyboard layout...</source></translation>
+        <source>Add new keyboard layout...</source>
+        <translation>Add new keyboard layout...</translation>
     </message>
 </context>
 <context>
     <name>KeyboardLayoutModule</name>
     <message>
         <location filename="../qml/KeyboardLayoutModule.qml" line="16"/>
-        <source><source>Keyboard layout</source></source>
-        <translation><source>Keyboard layout</source></translation>
+        <source>Keyboard layout</source>
+        <translation>Keyboard layout</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayoutModule.qml" line="34"/>
-        <source><source>done</source></source>
-        <translation><source>done</source></translation>
+        <source>done</source>
+        <translation>done</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayoutModule.qml" line="34"/>
-        <source><source>edit</source></source>
-        <translation><source>edit</source></translation>
+        <source>edit</source>
+        <translation>edit</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayoutModule.qml" line="57"/>
-        <source><source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source></source>
-        <translation><source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source></translation>
+        <source>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</source>
+        <translation>Add the corresponding input method in &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Manage Input Methods&apos;&gt;Input Method Management&lt;/a&gt; to ensure the keyboard layout works when added or switched.</translation>
     </message>
     <message>
         <location filename="../qml/KeyboardLayoutModule.qml" line="140"/>
-        <source><source>Add new keyboard layout...</source></source>
-        <translation><source>Add new keyboard layout...</source></translation>
+        <source>Add new keyboard layout...</source>
+        <translation>Add new keyboard layout...</translation>
     </message>
 </context>
 <context>
     <name>LayoutsChooser</name>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="30"/>
-        <source><source>Add new keyboard layout</source></source>
-        <translation><source>Add new keyboard layout</source></translation>
+        <source>Add new keyboard layout</source>
+        <translation>Add new keyboard layout</translation>
     </message>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="38"/>
-        <source><source>Search</source></source>
-        <translation><source>Search</source></translation>
+        <source>Search</source>
+        <translation>Search</translation>
     </message>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="67"/>
-        <source><source>Current language keyboard layouts</source></source>
-        <translation><source>Current language keyboard layouts</source></translation>
+        <source>Current language keyboard layouts</source>
+        <translation>Current language keyboard layouts</translation>
     </message>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="90"/>
-        <source><source>Cancel</source></source>
-            <translation><source>Cancel</source></translation>
+        <source>Cancel</source>
+            <translation>Cancel</translation>
     </message>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="97"/>
-        <source><source>Add</source></source>
-        <translation><source>Add</source></translation>
+        <source>Add</source>
+        <translation>Add</translation>
     </message>
 </context>
 <context>
@@ -198,8 +198,8 @@
         <location filename="../qml/ShortcutsModule.qml" line="14"/>
         <location filename="../qml/ShortcutsModule.qml" line="151"/>
         <location filename="../qml/ShortcutsModule.qml" line="152"/>
-        <source><source>None</source></source>
-        <translation><source>None</source></translation>
+        <source>None</source>
+        <translation>None</translation>
     </message>
     <message>
         <location filename="../qml/ShortcutsModule.qml" line="119"/>
@@ -231,63 +231,63 @@
     <name>dcc::Locale::dialectNames</name>
     <message>
         <location filename="../keyboard-layout/operation/dcclocale.cpp" line="62"/>
-        <source><source>Traditional Chinese (Chinese Hong Kong)</source></source>
-        <translation><source>Traditional Chinese (Chinese Hong Kong)</source></translation>
+        <source>Traditional Chinese (Chinese Hong Kong)</source>
+        <translation>Traditional Chinese (Chinese Hong Kong)</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/dcclocale.cpp" line="65"/>
-        <source><source>Traditional Chinese (Chinese Taiwan)</source></source>
-        <translation><source>Traditional Chinese (Chinese Taiwan)</source></translation>
+        <source>Traditional Chinese (Chinese Taiwan)</source>
+        <translation>Traditional Chinese (Chinese Taiwan)</translation>
     </message>
 </context>
 <context>
     <name>dcc::Locale::regionNames</name>
     <message>
         <location filename="../keyboard-layout/operation/dcclocale.cpp" line="86"/>
-        <source><source>Taiwan China</source></source>
-        <translation><source>Taiwan China</source></translation>
+        <source>Taiwan China</source>
+        <translation>Taiwan China</translation>
     </message>
 </context>
 <context>
     <name>dccV25::KeyboardController</name>
     <message>
         <location filename="../keyboard-layout/operation/keyboardcontroller.cpp" line="55"/>
-        <source><source>This shortcut conflicts with [%1]</source></source>
-            <translation><source>This shortcut conflicts with [%1]</source></translation>
+        <source>This shortcut conflicts with [%1]</source>
+            <translation>This shortcut conflicts with [%1]</translation>
     </message>
 </context>
 <context>
     <name>dccV25::ShortcutModel</name>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="248"/>
-        <source><source>System</source></source>
-        <translation><source>System</source></translation>
+        <source>System</source>
+        <translation>System</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="253"/>
-        <source><source>Window</source></source>
-        <translation><source>Window</source></translation>
+        <source>Window</source>
+        <translation>Window</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="258"/>
-        <source><source>Workspace</source></source>
-        <translation><source>Workspace</source></translation>
+        <source>Workspace</source>
+        <translation>Workspace</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="263"/>
-        <source><source>AssistiveTools</source></source>
-        <translation><source>AssistiveTools</source></translation>
+        <source>AssistiveTools</source>
+        <translation>AssistiveTools</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="268"/>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="339"/>
-        <source><source>Custom</source></source>
-        <translation><source>Custom</source></translation>
+        <source>Custom</source>
+        <translation>Custom</translation>
     </message>
     <message>
         <location filename="../keyboard-layout/operation/shortcutmodel.cpp" line="394"/>
-        <source><source>None</source></source>
-        <translation><source>None</source></translation>
+        <source>None</source>
+        <translation>None</translation>
     </message>
 </context>
 <context>
@@ -310,80 +310,80 @@
 <context>
     <name>GenericConfigPage</name>
     <message>
-        <source><source>Yes</source></source>
-        <translation><source>Yes</source></translation>
+        <source>Yes</source>
+        <translation>Yes</translation>
     </message>
     <message>
-        <source><source>No</source></source>
-        <translation><source>No</source></translation>
+        <source>No</source>
+        <translation>No</translation>
     </message>
     <message>
-        <source><source>Restore Defaults</source></source>
-        <translation><source>Restore Defaults</source></translation>
+        <source>Restore Defaults</source>
+        <translation>Restore Defaults</translation>
     </message>
     <message>
-        <source><source>Cancel</source></source>
-        <translation><source>Cancel</source></translation>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
     </message>
     <message>
-        <source><source>Apply</source></source>
-        <translation><source>Apply</source></translation>
+        <source>Apply</source>
+        <translation>Apply</translation>
     </message>
     <message>
-        <source><source>Save</source></source>
-        <translation><source>Save</source></translation>
+        <source>Save</source>
+        <translation>Save</translation>
     </message>
     <message>
-        <source><source>Click to set shortcut</source></source>
-        <translation><source>Click to set shortcut</source></translation>
+        <source>Click to set shortcut</source>
+        <translation>Click to set shortcut</translation>
     </message>
     <message>
-        <source><source>Remove</source></source>
-        <translation><source>Remove</source></translation>
+        <source>Remove</source>
+        <translation>Remove</translation>
     </message>
     <message>
-        <source><source>Add</source></source>
-        <translation><source>Add</source></translation>
+        <source>Add</source>
+        <translation>Add</translation>
     </message>
     <message>
-        <source><source>Edit</source></source>
-        <translation><source>Edit</source></translation>
+        <source>Edit</source>
+        <translation>Edit</translation>
     </message>
     <message>
-        <source><source>OK</source></source>
-        <translation><source>OK</source></translation>
+        <source>OK</source>
+        <translation>OK</translation>
     </message>
     <message>
-        <source><source>Select Font…</source></source>
-        <translation><source>Select Font…</source></translation>
+        <source>Select Font…</source>
+        <translation>Select Font…</translation>
     </message>
     <message>
-        <source><source>Choose Color</source></source>
-        <translation><source>Choose Color</source></translation>
+        <source>Choose Color</source>
+        <translation>Choose Color</translation>
     </message>
     <message>
-        <source><source>Font string, e.g. Sans Serif 11</source></source>
-        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+        <source>Font string, e.g. Sans Serif 11</source>
+        <translation>Font string, e.g. Sans Serif 11</translation>
     </message>
     <message>
-        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
-        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+        <source>Color, e.g. #FF0000FF (RGBA)</source>
+        <translation>Color, e.g. #FF0000FF (RGBA)</translation>
     </message>
     <message>
-        <source><source>Configure</source></source>
-        <translation><source>Configure</source></translation>
+        <source>Configure</source>
+        <translation>Configure</translation>
     </message>
     <message>
-        <source><source>Unsupported type (read-only): </source></source>
-        <translation><source>Unsupported type (read-only): </source></translation>
+        <source>Unsupported type (read-only): </source>
+        <translation>Unsupported type (read-only): </translation>
     </message>
     <message>
-        <source><source>Saving...</source></source>
-        <translation><source>Saving...</source></translation>
+        <source>Saving...</source>
+        <translation>Saving...</translation>
     </message>
     <message>
-        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
-        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+        <source>Failed to save configuration. Draft retained. Please retry.</source>
+        <translation>Failed to save configuration. Draft retained. Please retry.</translation>
     </message>
 </context>
 </TS>

@@ -3,31 +3,31 @@
     <name>AddonsPage</name>
     <message>
         <location filename="../qml/AddonsPage.qml" line="20"/>
-        <source><source>Add-ons</source></source>
-        <translation><source>Add-ons</source></translation>
+        <source>Add-ons</source>
+        <translation>Add-ons</translation>
     </message>
 </context>
 <context>
     <name>AdvancedSettingsModule</name>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="15"/>
-        <source><source>Advanced Settings</source></source>
-        <translation><source>Advanced Settings</source></translation>
+        <source>Advanced Settings</source>
+        <translation>Advanced Settings</translation>
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="41"/>
-        <source><source>&quot;Advanced Settings&quot; is only valid for the input method that uses the system settings, if the input method has its own settings, its own settings shall prevail.</source></source>
-        <translation><source>&quot;Advanced Settings&quot; is only valid for the input method that uses the system settings, if the input method has its own settings, its own settings shall prevail.</source></translation>
+        <source>&quot;Advanced Settings&quot; is only valid for the input method that uses the system settings, if the input method has its own settings, its own settings shall prevail.</source>
+        <translation>&quot;Advanced Settings&quot; is only valid for the input method that uses the system settings, if the input method has its own settings, its own settings shall prevail.</translation>
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="54"/>
-        <source><source>Global Config</source></source>
-        <translation><source>Global Config</source></translation>
+        <source>Global Config</source>
+        <translation>Global Config</translation>
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="70"/>
-        <source><source>Add-ons</source></source>
-        <translation><source>Add-ons</source></translation>
+        <source>Add-ons</source>
+        <translation>Add-ons</translation>
     </message>
     <message>
         <location filename="../qml/AdvancedSettingsModule.qml" line="81"/>
@@ -329,12 +329,12 @@
         <translation>&amp;Anvend</translation>
     </message>
     <message>
-        <source><source>Save</source></source>
-        <translation><source>Save</source></translation>
+        <source>Save</source>
+        <translation>Save</translation>
     </message>
     <message>
-        <source><source>Click to set shortcut</source></source>
-        <translation><source>Click to set shortcut</source></translation>
+        <source>Click to set shortcut</source>
+        <translation>Click to set shortcut</translation>
     </message>
     <message>
         <source>Remove</source>
@@ -357,32 +357,32 @@
         <translation>Vælg &amp;skrifttype ...</translation>
     </message>
     <message>
-        <source><source>Choose Color</source></source>
-        <translation><source>Choose Color</source></translation>
+        <source>Choose Color</source>
+        <translation>Choose Color</translation>
     </message>
     <message>
-        <source><source>Font string, e.g. Sans Serif 11</source></source>
-        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+        <source>Font string, e.g. Sans Serif 11</source>
+        <translation>Font string, e.g. Sans Serif 11</translation>
     </message>
     <message>
-        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
-        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+        <source>Color, e.g. #FF0000FF (RGBA)</source>
+        <translation>Color, e.g. #FF0000FF (RGBA)</translation>
     </message>
     <message>
         <source>Configure</source>
         <translation>Konfigurer</translation>
     </message>
     <message>
-        <source><source>Unsupported type (read-only): </source></source>
-        <translation><source>Unsupported type (read-only): </source></translation>
+        <source>Unsupported type (read-only): </source>
+        <translation>Unsupported type (read-only): </translation>
     </message>
     <message>
-        <source><source>Saving...</source></source>
-        <translation><source>Saving...</source></translation>
+        <source>Saving...</source>
+        <translation>Saving...</translation>
     </message>
     <message>
-        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
-        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+        <source>Failed to save configuration. Draft retained. Please retry.</source>
+        <translation>Failed to save configuration. Draft retained. Please retry.</translation>
     </message>
 </context>
 </TS>

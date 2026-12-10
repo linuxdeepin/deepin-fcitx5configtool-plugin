@@ -2,28 +2,28 @@
 <context>
     <name>ConfigDialogImpl</name>
     <message>
-        <source><source>&amp;OK</source></source>
-        <translation><source>&amp;OK</source></translation>
+        <source>&amp;OK</source>
+        <translation>&amp;OK</translation>
     </message>
     <message>
-        <source><source>&amp;Cancel</source></source>
-        <translation><source>&amp;Cancel</source></translation>
+        <source>&amp;Cancel</source>
+        <translation>&amp;Cancel</translation>
     </message>
     <message>
-        <source><source>Restore &amp;Defaults</source></source>
-        <translation><source>Restore &amp;Defaults</source></translation>
+        <source>Restore &amp;Defaults</source>
+        <translation>Restore &amp;Defaults</translation>
     </message>
     <message>
-        <source><source>Fcitx 5 is not running.</source></source>
-        <translation><source>Fcitx 5 is not running.</source></translation>
+        <source>Fcitx 5 is not running.</source>
+        <translation>Fcitx 5 is not running.</translation>
     </message>
     <message>
-        <source><source>Unable to load settings: %1</source></source>
-        <translation><source>Unable to load settings: %1</source></translation>
+        <source>Unable to load settings: %1</source>
+        <translation>Unable to load settings: %1</translation>
     </message>
     <message>
-        <source><source>This component does not expose configurable options.</source></source>
-        <translation><source>This component does not expose configurable options.</source></translation>
+        <source>This component does not expose configurable options.</source>
+        <translation>This component does not expose configurable options.</translation>
     </message>
     <message>
         <source>Configure</source>
@@ -38,32 +38,32 @@
         <translation>לא</translation>
     </message>
     <message>
-        <source><source>Remove</source></source>
-        <translation><source>Remove</source></translation>
+        <source>Remove</source>
+        <translation>Remove</translation>
     </message>
     <message>
         <source>Add</source>
         <translation>הוספה</translation>
     </message>
     <message>
-        <source><source>Edit</source></source>
-        <translation><source>Edit</source></translation>
+        <source>Edit</source>
+        <translation>Edit</translation>
     </message>
     <message>
-        <source><source>Move Up</source></source>
-        <translation><source>Move Up</source></translation>
+        <source>Move Up</source>
+        <translation>Move Up</translation>
     </message>
     <message>
-        <source><source>Move Down</source></source>
-        <translation><source>Move Down</source></translation>
+        <source>Move Down</source>
+        <translation>Move Down</translation>
     </message>
     <message>
-        <source><source>Select Font...</source></source>
-        <translation><source>Select Font...</source></translation>
+        <source>Select Font...</source>
+        <translation>Select Font...</translation>
     </message>
     <message>
-        <source><source>Select Font</source></source>
-        <translation><source>Select Font</source></translation>
+        <source>Select Font</source>
+        <translation>Select Font</translation>
     </message>
 </context>
 
