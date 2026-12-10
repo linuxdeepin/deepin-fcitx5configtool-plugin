@@ -17,12 +17,12 @@
         <translation>Fcitx 5 kører ikke.</translation>
     </message>
     <message>
-        <source><source>Unable to load settings: %1</source></source>
-        <translation><source>Unable to load settings: %1</source></translation>
+        <source>Unable to load settings: %1</source>
+        <translation>Unable to load settings: %1</translation>
     </message>
     <message>
-        <source><source>This component does not expose configurable options.</source></source>
-        <translation><source>This component does not expose configurable options.</source></translation>
+        <source>This component does not expose configurable options.</source>
+        <translation>This component does not expose configurable options.</translation>
     </message>
     <message>
         <source>Configure</source>
@@ -49,12 +49,12 @@
         <translation>Rediger</translation>
     </message>
     <message>
-        <source><source>Move Up</source></source>
-        <translation><source>Move Up</source></translation>
+        <source>Move Up</source>
+        <translation>Move Up</translation>
     </message>
     <message>
-        <source><source>Move Down</source></source>
-        <translation><source>Move Down</source></translation>
+        <source>Move Down</source>
+        <translation>Move Down</translation>
     </message>
     <message>
         <source>Select Font...</source>

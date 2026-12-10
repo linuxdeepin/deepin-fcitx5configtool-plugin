@@ -329,12 +329,12 @@
         <translation>&amp;Применить</translation>
     </message>
     <message>
-        <source><source>Save</source></source>
-        <translation><source>Save</source></translation>
+        <source>Save</source>
+        <translation>Save</translation>
     </message>
     <message>
-        <source><source>Click to set shortcut</source></source>
-        <translation><source>Click to set shortcut</source></translation>
+        <source>Click to set shortcut</source>
+        <translation>Click to set shortcut</translation>
     </message>
     <message>
         <source>Remove</source>
@@ -357,32 +357,32 @@
         <translation>Выбрать &amp;шрифт...</translation>
     </message>
     <message>
-        <source><source>Choose Color</source></source>
-        <translation><source>Choose Color</source></translation>
+        <source>Choose Color</source>
+        <translation>Choose Color</translation>
     </message>
     <message>
-        <source><source>Font string, e.g. Sans Serif 11</source></source>
-        <translation><source>Font string, e.g. Sans Serif 11</source></translation>
+        <source>Font string, e.g. Sans Serif 11</source>
+        <translation>Font string, e.g. Sans Serif 11</translation>
     </message>
     <message>
-        <source><source>Color, e.g. #FF0000FF (RGBA)</source></source>
-        <translation><source>Color, e.g. #FF0000FF (RGBA)</source></translation>
+        <source>Color, e.g. #FF0000FF (RGBA)</source>
+        <translation>Color, e.g. #FF0000FF (RGBA)</translation>
     </message>
     <message>
         <source>Configure</source>
         <translation>Настроить</translation>
     </message>
     <message>
-        <source><source>Unsupported type (read-only): </source></source>
-        <translation><source>Unsupported type (read-only): </source></translation>
+        <source>Unsupported type (read-only): </source>
+        <translation>Unsupported type (read-only): </translation>
     </message>
     <message>
-        <source><source>Saving...</source></source>
-        <translation><source>Saving...</source></translation>
+        <source>Saving...</source>
+        <translation>Saving...</translation>
     </message>
     <message>
-        <source><source>Failed to save configuration. Draft retained. Please retry.</source></source>
-        <translation><source>Failed to save configuration. Draft retained. Please retry.</source></translation>
+        <source>Failed to save configuration. Draft retained. Please retry.</source>
+        <translation>Failed to save configuration. Draft retained. Please retry.</translation>
     </message>
 </context>
 </TS>
