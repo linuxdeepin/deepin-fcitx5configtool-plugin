@@ -1,3 +1,9 @@
+deepin-fcitx5configtool-plugin (6.1.0) unstable; urgency=medium
+
+  * feat: migrate to Qt6 and restructure fcitx5 config tool plugin
+
+ -- Wang Yu <wangyu@uniontech.com>  Thu, 10 Dec 2026 21:28:59 +0800
+
 deepin-fcitx5configtool-plugin (6.0.43) unstable; urgency=medium
 
   * fix: append key symbol for dual-modifier shortcuts without Super
