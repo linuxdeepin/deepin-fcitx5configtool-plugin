@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 #ifndef PROCESSMONITOR_H
@@ -23,6 +23,7 @@ private Q_SLOTS:
 private:
     QTimer m_timer;
     QString m_previousProcessID;
+    bool m_hasObservedFcitx5 = false;
 };
 
 #endif // PROCESSMONITOR_H
