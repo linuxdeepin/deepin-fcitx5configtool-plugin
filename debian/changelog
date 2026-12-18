@@ -1,3 +1,9 @@
+deepin-fcitx5configtool-plugin (6.0.44) unstable; urgency=medium
+
+  * fix(fcitx5helper): wait for desktop autostart before restarting fcitx5
+
+ -- Wang Yu <wangyu@uniontech.com>  Fri, 18 Dec 2026 14:55:23 +0800
+
 deepin-fcitx5configtool-plugin (6.0.43) unstable; urgency=medium
 
   * fix: append key symbol for dual-modifier shortcuts without Super
