@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 - 2027 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2024-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 #include "processmonitor.h"
@@ -55,6 +55,7 @@ void ProcessMonitor::checkFcitx5Process() {
         if (!arguments.isEmpty()) {
             QString executableName = QFileInfo(arguments.first()).fileName();
             if (executableName == "fcitx5" || arguments.first() == "fcitx5") {
+                m_hasObservedFcitx5 = true;
                 // qCDebug(procMon) << "fcitx5 is already running with PID:" << m_previousProcessID;
                 return;
             }
@@ -66,7 +67,11 @@ void ProcessMonitor::checkFcitx5Process() {
     QString output, error;
     exeCommand("pgrep", QStringList() << "-u" << getCurrentUserName() << "-x" << "fcitx5", output, error);
     if (output.isEmpty()) {
-        qCDebug(procMon) << "fcitx5 not running, starting new process";
+        if (!m_hasObservedFcitx5) {
+            qCDebug(procMon) << "Waiting for the desktop autostart to launch fcitx5";
+            return;
+        }
+        qCDebug(procMon) << "fcitx5 stopped after startup, starting it again";
         m_previousProcessID.clear();
         QProcess process;
         bool started = process.startDetached(PROCESS_NAME, QStringList() << "-d");
@@ -76,6 +81,7 @@ void ProcessMonitor::checkFcitx5Process() {
             qCWarning(procMon) << "Failed to start fcitx5 process";
         }
     } else {
+        m_hasObservedFcitx5 = true;
         m_previousProcessID = output.trimmed();
         qCDebug(procMon) << "Found running fcitx5 process with PID:" << m_previousProcessID;
     }
@@ -84,26 +90,7 @@ void ProcessMonitor::checkFcitx5Process() {
 
 ProcessMonitor::ProcessMonitor(QObject *parent) : QObject(parent)
 {
-    // qCDebug(procMon) << "Entering ProcessMonitor constructor";
     connect(&m_timer, &QTimer::timeout, this, &ProcessMonitor::checkFcitx5Process);
-
-    QString output, error;
-    exeCommand("pgrep", QStringList() << "-u" << getCurrentUserName() << "-x" << "fcitx5", output, error);
-    if (!output.isEmpty()) {
-        QStringList pids = output.trimmed().split('\n', Qt::SkipEmptyParts);
-        for (const QString &pid : pids) {
-            qCDebug(procMon) << "Killing existing fcitx5 process with PID:" << pid;
-            QString killOutput, killError;
-            exeCommand("kill", QStringList() << pid.trimmed(), killOutput, killError);
-        }
-    }
-    QProcess process;
-    bool started = process.startDetached(PROCESS_NAME, QStringList() << "-d");
-    if (started) {
-        qCDebug(procMon) << "Successfully started fcitx5 process in constructor";
-    } else {
-        qCWarning(procMon) << "Failed to start fcitx5 process in constructor";
-    }
 }
 
 void ProcessMonitor::startMonitoring() {
