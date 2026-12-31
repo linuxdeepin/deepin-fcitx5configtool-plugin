@@ -165,7 +165,7 @@
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="67"/>
         <source>Current language keyboard layouts</source>
-        <translation>Aktualny język układów klawiatury</translation>
+        <translation>Układy klawiatury dla bieżącego języka</translation>
     </message>
     <message>
         <location filename="../qml/LayoutsChooser.qml" line="90"/>
